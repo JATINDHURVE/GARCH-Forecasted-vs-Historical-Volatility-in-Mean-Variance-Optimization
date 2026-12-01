@@ -1,8 +1,17 @@
-# GARCH-Forecasted-vs-Historical-Volatility-in-Mean-Variance-Optimization
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.12.4-blue)
-![R](https://img.shields.io/badge/R-4.5.1-276DC3)
-![License](https://img.shields.io/badge/License-Apache%202.0-green)
+# GARCH-Forecasted vs Historical Volatility in Mean-Variance Optimization
+
+**Does a GARCH volatility forecast build better mean-variance portfolios than historical volatility? 46 S&P 500 stocks, 13+ years, monthly rebalancing.**
+
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![R](https://img.shields.io/badge/R-4.5-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![status](https://img.shields.io/badge/status-complete-147D64)]()
+[![license](https://img.shields.io/badge/license-Apache%202.0-64748B)](LICENSE)
+
+</div>
 
 ## Table of Contents
 - [Project Overview](#project-overview)
